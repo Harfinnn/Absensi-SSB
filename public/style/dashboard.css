@@ -1,0 +1,310 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 5px;
+}
+
+.grid-container-two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+    justify-items: center;
+}
+
+.grid-container-khususpelatih {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    justify-items: center;
+}
+
+.grid-item-chart-khususpelatih {
+    width: 100%;
+    max-width: 700px;
+    box-sizing: border-box;
+}
+
+.grid-item-chart {
+    width: 100%;
+    max-width: 540px;
+    box-sizing: border-box;
+}
+
+.grid-container-three {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+}
+
+.grid-item {
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.custom-link {
+    color: white; /* Ubah ini dengan warna yang diinginkan */
+    text-decoration: none; /* Menghapus garis bawah default */
+}
+
+.custom-link:hover {
+    color: black; /* Warna saat hover */
+    text-decoration: underline; /* Menambah garis bawah saat hover */
+}
+
+.calendar-container {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.chart-container {
+    max-width: 100%;
+    width: 100%;
+    overflow-x: auto;
+    box-sizing: border-box;
+}
+
+.calendar-navigation {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.calendar-navigation .nav-button {
+    background-color: #3494fc;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+    margin: 0 3px;
+}
+
+.calendar-navigation .nav-button:hover {
+    background-color: #033a75;
+}
+
+.calendar-navigation .calendar-month-year {
+    flex: 1;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 5px;
+    color: #fff;
+}
+
+#calendar table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+    background-color: #fff;
+    color: black;
+}
+
+#calendar th, #calendar td {
+    width: 10%;
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+#calendar th {
+    background-color: #f4f4f4;
+    font-size: 13.3px;
+    text-align: center;
+}
+
+#calendar td.today {
+    background-color: #0393b8;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.small-box {
+    height: auto;
+    padding: 15px;
+    box-sizing: border-box;
+    background: #fff;
+    border-radius: 5px;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+
+.small-box h3 {
+    font-size: 38px;
+    font-weight: bold;
+    margin: 0;
+    color: #fff;
+}
+
+.small-box p {
+    font-size: 18px;
+    color: #fff;
+}
+
+.small-box .icon {
+    top: 10px;
+    right: 10px;
+    font-size: 90px;
+    color: rgb(252, 251, 251);
+}
+
+.bg-time {
+    background-color: #3DC2EC !important;
+}
+
+.bg-siswa {
+    background-color: #4B70F5 !important;
+}
+
+.bg-absen {
+    background-color: #03346E !important;
+}
+
+.bg-pelatih {
+    background-color: #4C3BCF !important;
+}
+
+.bg-izin {
+    background-color: #402E7A !important;
+}
+
+.bg-users {
+    background-color: #2b1e55 !important;
+}
+
+.bg-location {
+    background-color: #3A6D8C !important;
+}
+
+.information-container {
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.information-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+}
+
+.information-container th,
+.information-container td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.information-container th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+
+.information-container td {
+    background-color: #fff;
+}
+
+.information-container tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.information-container tr:hover {
+    background-color: #f1f1f1;
+}
+
+.attendance-summary table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+}
+
+.attendance-summary th,
+.attendance-summary td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.attendance-summary th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+
+.attendance-summary td {
+    background-color: #fff;
+}
+
+.attendance-summary tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.attendance-summary tr:hover {
+    background-color: #f1f1f1;
+}
+
+
+@media (max-width: 780px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+    .grid-container-two {
+        grid-template-columns: 1fr;
+    }
+    .grid-container-three {
+        grid-template-columns: 1fr;
+    }
+    .small-box h3 {
+        font-size: 30px;
+    }
+    .small-box p {
+        font-size: 16px;
+    }
+    .calendar-container {
+        padding: 5px;
+    }
+    .chart-container {
+        padding: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+    .grid-container-two {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+    .grid-container-khususpelatih {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+    .grid-container-three {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+    .small-box h3 {
+        font-size: 24px;
+    }
+    .small-box p {
+        font-size: 14px;
+    }
+    .calendar-container {
+        font-size: 10px;
+        padding: 5px;
+    }
+    .chart-container {
+        font-size: 10px;
+        padding: 5px;
+    }
+    .calendar-navigation .nav-button {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+    .attandace-summary {
+        background-color: gray;
+    }
+}
